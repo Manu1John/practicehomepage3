@@ -1,0 +1,206 @@
+.header{
+    width: 100%;
+    height: 70px;
+
+}
+
+body{
+    margin: 0;
+}
+
+
+.head_left{
+    width: 25%;
+    float: left;
+
+
+}
+.icon_three{
+
+    height: 30px;
+    width: 30px;
+    margin-top: 15px;
+    margin-left: 22px;  
+    float: left;
+    
+
+}
+
+.youtube{
+    margin-left: 7px;
+    font-size: 22px;
+    text-decoration: none;
+    color:black;
+        margin-top: 15px;
+    margin-left: 4px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+
+}
+
+.head_right{
+    width: 75%;
+    float: left;
+        padding-top: 10px;
+
+}
+
+.search_box{
+    width: 525px;
+    background-color: rgb(240, 240, 247);
+    border-radius: 40px;
+    height: 35px;
+    border-color: cadetblue;
+    background-color: whitesmoke;
+    padding-left: 15px;
+    font-size: 20px;
+    float: left;
+}
+
+.mic{
+    width: 35px;
+    height: 30px;
+    margin-left: 10px;
+    margin-top: 2px;
+    float: left;
+}
+
+.create_button{
+
+    margin-left: 202px;
+    width: 110px;
+    height: 35px;
+    border-radius: 40px;
+    border: none;
+    font-size: 17px;
+    float: left;
+    margin-top: 5px;
+}
+
+.bell_ring{
+    width: 35px;
+    height: 30px;
+    margin-top: 5px;
+    margin-left: 30px;
+
+
+}
+
+.profile_dp{
+    width: 45px;
+    height: 39px;
+    margin-top: 0px;
+    margin-left: 10px;
+}
+.main_body{
+    width: 100%;
+    height: 500px;
+    background-color: beige;
+
+
+}
+.body_left{
+    width: 17%;
+    float: left;
+}
+
+.body_right{
+    width: 83%;
+    float: left;
+}
+
+.home_icon{
+    width: 25px;
+    height: 25px;
+    margin-top: 25px;
+    float: left;
+    margin-left: 25px;
+}
+
+.homepara{
+
+    margin-top: 32px;
+    margin-left: 60px;
+    font-family: "Roboto", "Arial", sans-serif;
+    font-weight: 500;
+    font-size: 17px;
+    
+}
+
+.shortspara{
+    margin-top: 45px;
+    margin-left: 60px;
+    font-family: "Roboto", "Arial", sans-serif;
+
+    font-weight: 500;
+    font-size: 17px;
+}
+.subpara{
+    margin-top: 45px;
+    margin-left: 60px;
+    font-family: "Roboto", "Arial", sans-serif;
+
+    font-weight: 500;
+    font-size: 17px;
+}
+.historypara{
+    margin-top: 36px;
+    margin-left: 60px;
+    font-family: "Roboto", "Arial", sans-serif;
+
+    font-weight: 500;
+    font-size: 17px;
+}
+.playlistpara{
+    margin-top: 44px;
+    margin-left: 60px;
+    font-family: "Roboto", "Arial", sans-serif;
+
+    font-weight: 500;
+    font-size: 17px;
+}
+.para_your_videos{
+    margin-top: 44px;
+    margin-left: 60px;
+    font-family: "Roboto", "Arial", sans-serif;
+
+    font-weight: 500;
+    font-size: 17px;
+}
+.watchlater_para{
+    margin-top: 44px;
+    margin-left: 60px;
+    font-family: "Roboto", "Arial", sans-serif;
+
+    font-weight: 500;
+    font-size: 17px;
+
+}
+
+.Liked_vieos_para{
+        margin-top: 44px;
+    margin-left: 60px;
+    font-family: "Roboto", "Arial", sans-serif;
+
+    font-weight: 500;
+    font-size: 17px;
+}
+.frame_class{
+margin-left: 10px;
+margin-top: 50px;
+cursor: pointer;
+box-shadow: 10px 10px lightblue;
+
+}
+
+.frame_class:hover{
+    background-color: burlywood;
+}
+.alink{
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+
+.alink:hover{
+    color: cadetblue;
+}
